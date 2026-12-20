@@ -1,0 +1,88 @@
+
+--- Chunk 1 ---
+Question: How can I place an order?
+Answer: Browse the products, select an item, add it to your cart, enter the delivery address, choose an available payment method, and confirm the order. An order confirmation message will appear after successful placement.
+
+--- Chunk 2 ---
+Question: How can I track my order?
+Answer: Open the Orders section in your account and select the relevant order. The tracking page displays the latest available order status and shipment updates.
+
+--- Chunk 3 ---
+Question: Can I change my delivery address?
+Answer: Address changes may be possible before the order is dispatched. Contact customer support with the order reference. Changes cannot be guaranteed after dispatch.
+
+--- Chunk 4 ---
+Question: Which payment methods are accepted?
+Answer: The sample store accepts UPI, debit cards, credit cards, and cash on delivery where that option is available.
+
+--- Chunk 5 ---
+Question: What should I do if payment fails?
+Answer: Check whether your bank or payment app shows a completed transaction. If money was debited but the order was not confirmed, keep the transaction reference and contact support. Do not share your PIN, password, or one-time password.
+
+--- Chunk 6 ---
+Question: Can I pay after delivery?
+Answer: Cash on delivery may be available for eligible products and delivery locations. The option is shown at checkout when supported.
+
+--- Chunk 7 ---
+Question: How long does delivery take?
+Answer: The estimated delivery date is shown on the product page and order details. Delivery time can vary by location, courier availability, weather, and other operational conditions.
+
+--- Chunk 8 ---
+Question: What if my order is delayed?
+Answer: Check the tracking page for the latest update. If the estimated delivery date has passed and there is no useful update, contact customer support with your order reference.
+
+--- Chunk 9 ---
+Question: Can I request a specific delivery time?
+Answer: A specific delivery time cannot be guaranteed. Available delivery preferences, if any, are displayed during checkout.
+
+--- Chunk 10 ---
+Question: Can I return a product?
+Answer: Return eligibility depends on the product category and the condition of the item. The product page and order details show the applicable return window and conditions.
+
+--- Chunk 11 ---
+Question: How do I request a return?
+Answer: Open Orders, select the item, and choose Return if the option is available. Select the reason and follow the instructions. Support may request photos when needed to understand a damaged or incorrect item.
+
+--- Chunk 12 ---
+Question: What condition should a returned item be in?
+Answer: Unless the product-specific policy says otherwise, return the item with its included accessories, labels, and original packaging where available. Items must meet the applicable return conditions.
+
+--- Chunk 13 ---
+Question: When will I receive my refund?
+Answer: After a return or cancellation is approved, the refund is initiated to the original payment method where supported. The time taken for the amount to appear depends on the payment provider or bank.
+
+--- Chunk 14 ---
+Question: How can I check refund status?
+Answer: Open the relevant order and review its refund status. If the displayed processing period has passed, contact support with the order reference and refund reference, if available.
+
+--- Chunk 15 ---
+Question: Can I receive a refund to a different account?
+Answer: Refunds normally follow the original payment route. Contact support if the original payment method is no longer available. Never provide banking passwords, PINs, or one-time passwords.
+
+--- Chunk 16 ---
+Question: How can I cancel an order?
+Answer: Open Orders, select the order, and choose Cancel if the option is available. Follow the on-screen instructions.
+
+--- Chunk 17 ---
+Question: Can I cancel an order after dispatch?
+Answer: Cancellation may no longer be available after dispatch. Check the order page for the available options or contact customer support.
+
+--- Chunk 18 ---
+Question: Will I receive a refund after cancellation?
+Answer: If a prepaid order is successfully cancelled, the applicable refund is initiated according to the refund process. For cash-on-delivery orders, no payment refund is generally needed if no payment was collected.
+
+--- Chunk 19 ---
+Question: How do I contact customer support?
+Answer: Use the Help or Contact Support section in the sample store account. Provide the order reference and a short description of the issue. Do not send passwords or payment authentication codes.
+
+--- Chunk 20 ---
+Question: What should I do if I receive a damaged product?
+Answer: Open the order details and submit a return or issue request if available. Describe the issue clearly and attach relevant photos if requested.
+
+--- Chunk 21 ---
+Question: What if I receive the wrong item?
+Answer: Check the order details and submit an issue request from the Orders section. Include the order reference and a description of the item received.
+
+--- Chunk 22 ---
+Question: Can I change or delete my account details?
+Answer: Use the account settings page to review available profile options. For changes you cannot make there, contact support.
